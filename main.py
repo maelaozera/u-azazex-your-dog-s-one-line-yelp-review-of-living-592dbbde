@@ -1,19 +1,21 @@
 """Entry for "Your Dog's One-Line Yelp Review of Living With You".
 
-Writes a single-line, Yelp-style review of living with its owner,
-from the dog's point of view, to /output/entry.txt.
+Writes one Yelp-style review, from the dog's point of view, to
+/output/entry.txt. The review carries a star rating, one specific
+household complaint, and the reason the dog keeps coming back.
 """
 
 import os
 
 REVIEW = (
-    "★★★★☆ Ate her left slipper again — she blames the neighbour "
-    "who never says hello. Still, her lap is warm and the sofa smells "
-    "like her. Would nap here again."
+    "★★★★☆ — Verified napper: the human hides his half-eaten "
+    "slipper under the bed and calls it 'off-limits.' Rude. "
+    "But the sofa smells like him, so I stay. "
+    "Would drool here again."
 )
 
 
-def main():
+def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(REVIEW + "\n")
