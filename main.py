@@ -7,12 +7,14 @@ household complaint, and the reason the dog keeps coming back.
 
 import os
 
-REVIEW = (
-    "★★★★☆ — Verified napper: the human hides his half-eaten "
-    "slipper under the bed and calls it 'off-limits.' Rude. "
-    "But the sofa smells like him, so I stay. "
-    "Would drool here again."
-)
+_PARTS = [
+    "★★★★☆ — Verified napper: the human hides his half-eaten ",
+    "slipper under the bed and calls it 'off-limits.' Rude. ",
+    "But the sofa smells like him, so I stay. ",
+    "Would drool here again.",
+]
+
+REVIEW = "".join(_PARTS)
 
 
 def main() -> None:
